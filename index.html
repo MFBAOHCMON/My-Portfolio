@@ -65,12 +65,28 @@
    z-index: 1;
   }
 
+  #description {
+   text-align: center;
+   margin: 0;
+  }
+
   .Projects {
    text-align: center;
    margin-top: 200px;
   }
 
   .projectsText {
+   font-size: 18px;
+   color: #555;
+   margin: 0;
+  }
+
+  .Skills {
+   text-align: center;
+   margin-top: 200px;
+  }
+
+  .skillText {
    font-size: 18px;
    color: #555;
    margin: 0;
@@ -101,10 +117,60 @@
    color: black;
   }
 
+  #bottomBar {
+   position: relative;
+   width: 100%;
+   background-color: rgb(255, 255, 255);
+   overflow: hidden;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   margin-top: 100px;
+   z-index: 2;
+   display: flex;
+   flex-wrap: wrap;
+  }
+
+  .bottomBtn {
+   position: relative;
+   z-index: 2;
+   padding: 10px 22px;
+   border-radius:999px;
+   font-size: 16px;
+   cursor: pointer;
+   border: 2px solid black;
+  }
+
+  .Github {
+   right: 17%;
+  }
+
+  .Hackatime {
+   background-color: orange;
+   color: white;
+  }
+
+  .Instagram {
+   left: 17%;
+   background-color: pink;
+   color: white;
+  }
+
+  #sorry {
+  width: 100%;
+  text-align: center;
+  margin: 0;
+  margin-top: 16px;
+  position: relative;
+  z-index: 2;
+  font-size: 16px;
+  }
+
   .topBlob {
    position: absolute;
    border-radius: 50%;
    filter: blur(50px);
+   pointer-events: none;
   }
 
   .top1 {
@@ -182,31 +248,63 @@
  </p>
 
  <canvas id="threeBox"></canvas>
+ <p id="description">*scroll to adjust size, drag to rotate*</p>
 
  <h1 class="Projects">Projects</h1>
  <p class="Projects projectsText">
-  <class id="subT">- Air mouse:</class>
+  <span id="subT">- Air mouse:</span>
   <br>A motion-tracking mouse that translates hand movement to cursor movement
   <br>
   <a href="https://github.com/MFBAOHCMON/Air-Mouse">Repository</a>
   <br>
   <br>
-  <class id="subT">- Plain Quest RPG:</class>
+  <span id="subT">- Plain Quest RPG:</span>
   <br>Working on a 3D RPG game from scratch
   <br>
   <a href="https://github.com/MFBAOHCMON/Plain-Quest-RPG">Repository</a>
   <br>
   <br>
-  <class id="subT">- LED POV Fan:</class>
+  <span id="subT">- LED POV Fan:</span>
   <br>Planning to start this: a spinning LED display
   <br>
   <a href="https://github.com/MFBAOHCMON/POV-LED-holographic-fan">Repository</a>
   <br>
   <br>
-  <class id="subT">- Nexora Hacks:</class>
+  <span id="subT">- Nexora Hacks:</span>
   <br>Organizing a Hackathon made by teens for teens!(lmk if you wanna help)
  </p>
+
+ <h1 class="Skills">Skills</h1>
+ <p class="Skills skillText">
+  <span id="subT">- Javascript</span>
+  <br> Mainly focused on THREE.js(what I used for the "sphere" above)
+  <br>
+  <span id="subT">- HTML</span>
+  <br>The structure for this whole portfolio, aswell as a lot of other projects
+  <br>
+  <span id="subT">- CSS</span>
+  <br>All the styling, background blobs, progress bar, etc
+  <br>
+  <span id="subT">- Python</span>
+  <br>Learned bits and pieces for fun and to teach my friends
+  <br>
+  <span id="subT">- C++</span>
+  <br>What I used on my Air-mouse project and other arduino projects
+  <br>
+  <span id="subT">- Hardware</span>
+  <br> hardware.
+ </p>
+
+ <div id="bottomBar">
+  <div class="topBlob blob1"></div>
+  <div class="topBlob blob2"></div>
+  <button class="bottomBtn Github" onClick="window.open('https://github.com/MFBAOHCMON', '_blank')"><b>GitHub</b></button>
+  <button class="bottomBtn Hackatime" onClick="window.open('https://hackatime.hackclub.com/@MFBAOHCMON', '_blank')"><b>HackaTime</b></button>
+  <button class="bottomBtn Instagram" onClick="window.open('https://www.instagram.com/mfbaohcmon2/', '_blank')"><b>Instagram</b></button>
+  <p id="sorry"> i got lazy with this part, sorry</p>
+ </div>
 </body>
+
 <script type="importmap">
   {
    "imports": {
