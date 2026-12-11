@@ -1,5 +1,9 @@
 # My-Portfolio
-This document overlays how to run the site
+This document overlays instructions and talks about the project
+
+## Overview
+
+This is a basic portfolio made for Phantom hack club. It talks about me, my projects, and software skills that I have. It's not super detailed, but I tried my best on it, I'm just really bad at making websites. 
 
 ## Instructions
 Choose 1 of the 2 methods
