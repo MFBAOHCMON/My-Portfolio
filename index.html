@@ -6,33 +6,102 @@
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>Document</title>
  <style>
+
+  html {
+   scrollbar-width: none;
+  }
+
+  body::-webkit-scrollbar {
+   display: none;
+  }
+
   body {
    margin: 0;
    padding: 0;
+  }
+
+  #progressBar {
+   position: absolute;
+   bottom: 0;
+   left: 0;
+   height: 3px;
+   width: 0%;
+   background: linear-gradient(90deg, #a855f7, #ff2d55, #3b82f6);
+   z-index: 5;
   }
 
   #header {
    position: relative;
    text-align: center;
    font-size: 90px;
-   bottom: -100px;
+   margin-top: 150px;
+   margin-bottom: 0px;
+   z-index: 1;
   }
 
   #subText {
    position: relative;
    text-align: center;
-   bottom: -100px;
+   z-index: 1;
+  }
+
+  .About {
+   position: relative;
+   text-align: center;
+   margin-top: 350px;
+   z-index: 1;
+  }
+
+  .aboutText {
+   font-size: 18px;
+   color: #555;
+   margin: 0;
+  }
+
+  #threeBox {
+   position: fixed;
+   top: 0;
+   left: 0;
+   height: 100%;
+   width: 100%;
+   z-index: 0;
+  }
+
+  .Projects {
+   text-align: center;
+   margin-top: 300px;
+  }
+
+  .projectsText {
+   font-size: 18px;
+   color: #555;
+   margin: 0;
+  }
+
+  #subT {
+   color: black;
   }
 
   #topBar {
-   position: fixed ;
+   position: fixed;
    top: 0;
    width: 100%;
-   height: 40px;
+   height: 60px;
    background-color: rgb(255, 255, 255);
    overflow: hidden;
+   display: flex;
+   align-items: center;
+   padding-left: 20px;
   }
-  
+
+  #topText {
+   position: relative;
+   z-index: 2;
+   margin: 0;
+   font-size: 25px;
+   color: black;
+  }
+
   .topBlob {
    position: absolute;
    border-radius: 50%;
@@ -46,7 +115,7 @@
    right: 40%;
    background: #a855f7;
   }
-  
+
   .top2 {
    width: 250px;
    height: 400px;
@@ -54,7 +123,7 @@
    left: 60%;
    background: #ff2d55;
   }
-  
+
   .blob {
    position: fixed;
    border-radius: 50%;
@@ -76,7 +145,6 @@
    background: #ff2d55;
    bottom: 0px;
    right: -80px;
-
   }
 
   .blob3 {
@@ -90,10 +158,10 @@
 </head>
 
 <body>
+ <div id="threeBox"></div>
 
  <h1 id="header">My Portfolio</h1>
  <h2 id="subText">By Zafeer "MFBAOHCMON"</h2>
-
  <div class="blob blob1"></div>
  <div class="blob blob2"></div>
  <div class="blob blob3"></div>
@@ -102,7 +170,49 @@
   <div class="topBlob top1"></div>
   <div class="topBlob top2"></div>
   <div class="topBlob top3"></div>
+  <h3 id="topText">👻Phantom Portfolio</h3>
+  <div id="progressBar"></div>
  </div>
-</body>
 
+ <H1 class="About">About Me</H1>
+ <p class="About aboutText">
+  I'm Zafeer, nicknamed "MFBAOHCMON"(long story),
+  <br>
+  a grade 10 student larping hardware & software. I enjoy
+  <br>
+  building interactive and creative projects
+ </p>
+
+ <h1 class="Projects">Projects</h1>
+ <p class="Projects projectsText">
+  <class id="subT">- Air mouse:</class>
+  <br>A motion-tracking mouse that translates hand movement to cursor movement
+  <br>
+  <a href="https://github.com/MFBAOHCMON/Air-Mouse">Repository</a>
+  <br>
+  <br>
+  <class id="subT">- Plain Quest RPG:</class>
+  <br>Working on a 3D RPG game from scratch
+  <br>
+  <a href="https://github.com/MFBAOHCMON/Plain-Quest-RPG">Repository</a>
+  <br>
+  <br>
+  <class id="subT">- LED POV Fan:</class>
+  <br>Planning to start this: a spinning LED display
+  <br>
+  <a href="https://github.com/MFBAOHCMON/POV-LED-holographic-fan">Repository</a>
+  <br>
+  <br>
+  <class id="subT">- Nexora Hacks:</class>
+  <br>Organizing a Hackathon made by teens for teens!(lmk if you wanna help)
+ </p>
+</body>
+<script>
+ window.addEventListener('scroll', () => {
+  const scrolled = window.scrollY
+  const total = document.body.scrollHeight - window.innerHeight
+  const percent = (scrolled / total) * 100
+  document.getElementById('progressBar').style.width = percent + '%'
+ })
+</script>
 </html>
